@@ -8,6 +8,21 @@
 
 Для открытия проекта можно передать путь к `.unform` первым аргументом. Редактор читает проекты форматов 1–3 и сохраняет проекты в формате 4. Чтобы сохранить исходный файл отдельно, используйте **Save as**.
 
+## Примеры обложек
+
+<table>
+  <tr>
+    <td><a href="assets/covers/try.png"><img src="assets/covers/try.png" alt="TrY — зелёный холм, деревья и серая надпись" width="240"></a></td>
+    <td><a href="assets/covers/yeah.png"><img src="assets/covers/yeah.png" alt="end — планеты на чёрном фоне и вытянутая белая надпись" width="240"></a></td>
+    <td><a href="assets/covers/peak.png"><img src="assets/covers/peak.png" alt="aqua — океан и белое поле с красным текстом вдоль края" width="240"></a></td>
+  </tr>
+  <tr>
+    <td><a href="assets/covers/whereami.png"><img src="assets/covers/whereami.png" alt="still here? — дерево на светлом фоне и вытянутая чёрная надпись" width="240"></a></td>
+    <td><a href="assets/covers/rocks.png"><img src="assets/covers/rocks.png" alt="Rocks — каменистый берег и чёрная надпись на белом фоне" width="240"></a></td>
+    <td><a href="assets/covers/there.png"><img src="assets/covers/there.png" alt="u see? — красная надпись над зелёными холмами" width="240"></a></td>
+  </tr>
+</table>
+
 ## Сборка Windows x64
 
 Проверенная конфигурация использует Qt 6.8.3 для LLVM-MinGW x64, LLVM-MinGW UCRT x86_64 `20261020`, CMake 3.31.6 и Ninja 1.13.2. Для запуска нужен драйвер с OpenGL 4.5 Core. CMake также принимает Qt 6.8+ для совместимого комплекта компилятора. Qt SVG используется для эмодзи. Qt Image Formats добавляет поддержку импорта WebP и TIFF.
