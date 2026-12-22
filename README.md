@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td><a href="assets/covers/whereami.png"><img src="assets/covers/whereami.png" alt="still here? — дерево на светлом фоне и вытянутая чёрная надпись" width="240"></a></td>
-    <td><a href="assets/covers/rocks.png"><img src="assets/covers/rocks.png" alt="Rocks — каменистый берег и чёрная надпись на белом фоне" width="240"></a></td>
+    <td><a href="assets/covers/aqua-1st-track.png"><img src="assets/covers/aqua-1st-track.png" alt="Первый трек Aqua — облака и вытянутая чёрная надпись" width="240"></a></td>
     <td><a href="assets/covers/there.png"><img src="assets/covers/there.png" alt="u see? — красная надпись над зелёными холмами" width="240"></a></td>
   </tr>
 </table>
