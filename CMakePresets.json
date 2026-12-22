@@ -1,0 +1,24 @@
+{
+  "version": 5,
+  "configurePresets": [
+    {
+      "name": "windows-release",
+      "displayName": "Windows x64 Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/windows-release",
+      "installDir": "${sourceDir}/dist/unform-0.2.3",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_PREFIX_PATH": "$env{QTDIR}",
+        "BUILD_TESTING": "ON"
+      }
+    }
+  ],
+  "buildPresets": [{"name": "windows-release", "configurePreset": "windows-release"}],
+  "testPresets": [{
+    "name": "windows-release",
+    "configurePreset": "windows-release",
+    "environment": {"PATH": "$env{QTDIR}/bin;$penv{PATH}"},
+    "output": {"outputOnFailure": true}
+  }]
+}
