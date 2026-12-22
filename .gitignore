@@ -1,0 +1,7 @@
+/build/
+/dist/
+/qa/
+/.qt/
+/CMakeUserPresets.json
+/aqtinstall.log
+__pycache__/
